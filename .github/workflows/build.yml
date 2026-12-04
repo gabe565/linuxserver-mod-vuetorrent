@@ -4,7 +4,7 @@ on: push
 
 env:
   VUETORRENT_REPO: WDaan/VueTorrent
-  VUETORRENT_REF: v2.37.0
+  VUETORRENT_REF: v2.38.0
 
 jobs:
   build:
